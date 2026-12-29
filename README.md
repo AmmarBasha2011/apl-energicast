@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة energicast للغة APL
 
 مكتبة energicast للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `energicast`.
